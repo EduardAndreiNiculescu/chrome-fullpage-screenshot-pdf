@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Screenshot Pagină Completă → PDF",
+  "version": "1.0.0",
+  "description": "Un click pe iconiță: face screenshot la toată pagina (nu doar ce se vede) și salvează direct un PDF.",
+  "action": {
+    "default_title": "Captează pagina completă în PDF",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["activeTab", "scripting", "downloads"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
